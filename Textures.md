@@ -1,4 +1,4 @@
-Alan Wake 2 textures are just plain DDS files, however they use `.tex` extension, to view and export textures easily you can use this [Noesis Plugin](https://github.com/Modding-Haven/fmt_AW2_TEX-Noesis-Plugin)
+Alan Wake 2 textures are just plain DDS files, however they use `.tex` extension, to view and export textures easily you can use this [Noesis Plugin](https://github.com/SilverEzredes/fmt_AW2_TEX-Noesis-Plugin)
 
 Once exported as `.dds` you can use either [Intel Texture Works](https://www.intel.com/content/www/us/en/developer/articles/tool/intel-texture-works-plugin.html) or [Nvidia Texture Tools](https://developer.nvidia.com/texture-tools-exporter) to edit the DDS files in Photoshop.
 - The DDS compression format must be the same as the original, you can see the format in Noesis' Debug Log when you open a `.tex` file.
