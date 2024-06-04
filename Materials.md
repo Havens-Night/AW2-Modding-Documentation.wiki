@@ -1,7 +1,7 @@
 Alan Wake 2's `.material` files are the equivalent to material instances `.mi` for Unreal Engine games or `.mdf` files found in RE Engine games.\
 These control the parameters of a material on a mesh and its submeshes. 
 
-To edit them you will need [010 Editor](https://www.sweetscape.com/download/010editor/) and the [AW2_material template](https://github.com/Modding-Haven/AW2_material.bt).
+To edit them you will need [010 Editor](https://www.sweetscape.com/download/010editor/) and the [AW2_material template](https://github.com/SilverEzredes/AW2_material.bt).
 
 > [!note]
 > If you've never used 010 Editor before then start here (LINK HERE)
