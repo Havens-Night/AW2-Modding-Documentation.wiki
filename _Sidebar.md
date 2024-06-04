@@ -1,0 +1,7 @@
+# [Home](https://github.com/Modding-Haven/AW2-Modding-Documentation/wiki)
+## [Installing Mods](https://github.com/Modding-Haven/AW2-Modding-Documentation/wiki/Installing-Mods)
+## [Extracting Game Files](https://github.com/Modding-Haven/AW2-Modding-Documentation/wiki/Extracting-Game-Files)
+### [Textures](https://github.com/Modding-Haven/AW2-Modding-Documentation/wiki/Textures)
+### [Materials](https://github.com/Modding-Haven/AW2-Modding-Documentation/wiki/Materials)
+### [Models](https://github.com/Modding-Haven/AW2-Modding-Documentation/wiki/Models)
+### [Scripts](https://github.com/Modding-Haven/AW2-Modding-Documentation/wiki/Scripts)
