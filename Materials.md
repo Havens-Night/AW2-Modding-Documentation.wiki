@@ -22,4 +22,4 @@ If you set the `R` float value to `1.0` it will completely override the settings
 <img src="https://github.com/Modding-Haven/AW2-Modding-Documentation/blob/main/images/material/aw2_material_03.png">
 
 >[!note]
-> Using the loose file loader, you can edit the material file and then reload a save to see your changes in *almost* real-time.
+> Using the loose file loader, you can edit a material file and then reload a save to see your changes in *almost* real-time.
