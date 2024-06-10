@@ -2,7 +2,7 @@
 - Extract the zip file into your AlanWake2 game directory.
 > [...]\EpicGames\AlanWake2 (where the AlanWake2.exe is located)
 
-- Download any mod from Nexus.
+- Download any mod from [Nexus](https://www.nexusmods.com/alanwake2).
 - Extract and copy the `data_pc` folder into your AlanWake2 game directory.
 
 > [!note]
