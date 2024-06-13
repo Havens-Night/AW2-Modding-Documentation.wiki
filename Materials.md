@@ -18,5 +18,5 @@ To edit them you will need [010 Editor](https://www.sweetscape.com/download/010e
 If you set the `R` float value to `1.0` it will completely override the settings of the extra material param and will use the base material's values instead.
 <img src="https://github.com/Modding-Haven/AW2-Modding-Documentation/blob/main/images/material/aw2_material_03.png">
 
->[!note]
+>[!tip]
 > Using the loose file loader, you can edit a material file and then reload a save to see your changes in *almost* real-time.
